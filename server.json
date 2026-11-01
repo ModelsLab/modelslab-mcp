@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ModelsLab/modelslab",
+  "title": "ModelsLab",
+  "description": "Generate images, video, speech and music, and run LLM chat, across 10,000+ models on ModelsLab.",
+  "repository": { "url": "https://github.com/ModelsLab/modelslab-mcp", "source": "github" },
+  "version": "1.1.0",
+  "websiteUrl": "https://docs.modelslab.com/mcp-web-api/overview",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://modelslab.com/mcp/v7",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "ModelsLab API key from https://modelslab.com/dashboard/api-keys",
+          "isRequired": true,
+          "isSecret": true,
+          "value": "Bearer {api_key}",
+          "variables": { "api_key": { "description": "ModelsLab API key", "isRequired": true, "isSecret": true } }
+        }
+      ]
+    }
+  ]
+}
