@@ -4,6 +4,8 @@
 
 <h1 align="center">ModelsLab MCP Server</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-modelslab-modelslab-mcp-7fa31349/badge.svg)](https://www.tensorblock.co/mcp/servers/github-modelslab-modelslab-mcp-7fa31349)
+
 <p align="center">
   Generate images, video, speech, music and sound effects, and run LLM chat, across 10,000+ AI models from any MCP client.
 </p>
